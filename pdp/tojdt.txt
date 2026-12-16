@@ -1,0 +1,308 @@
+Política de Privacidade — TODOS! (TODOS Os Jogos De Tabuleiro!)
+YanaKa-ON! — Technology & Software Lab
+
+Última atualização: 16/12/2026
+Vigência a partir de: 16/12/2026
+Contato do controlador e do encarregado de proteção de dados:
+msr0@yahoo.com
+
+1. Quem somos e o que esta política cobre
+
+Esta política explica como o aplicativo TODOS! (TODOS Os Jogos De
+Tabuleiro!), desenvolvido pela YanaKa-ON! — Technology & Software
+Lab ("nós", "controlador"), trata dados pessoais quando você usa o
+aplicativo no Android.
+
+O TODOS! é um jogo de tabuleiro local (xadrez e damas em suas
+variantes), sem conta, sem login e sem jogo online. O aplicativo
+exibe anúncios em formato de banner na versão gratuita, oferece uma
+compra opcional chamada Premium que remove os anúncios e usa
+serviços de diagnóstico e estatísticas de uso. Esta política cobre
+todos esses tratamentos. O jogo em si funciona no aparelho, mas o
+aplicativo não é totalmente offline: anúncios, diagnóstico,
+estatísticas e a compra usam conexão com a internet.
+
+2. Resumo honesto
+
+- Não temos conta nem cadastro: você não informa nome, e-mail ou
+  telefone para jogar.
+- Partidas, nomes de jogadores que você digita, histórico e
+  configurações ficam no seu aparelho e não são enviados para nós.
+- Para corrigir falhas e entender o uso de forma agregada, usamos o
+  Google Firebase (Analytics e Crashlytics). Isso pode ser desligado
+  em Configurações > Privacidade.
+- Na versão gratuita, exibimos banners de publicidade por meio do
+  Appodeal e de redes de anúncio parceiras. Para isso, o ID de
+  publicidade do Android (Advertising ID/AAID) e dados técnicos de
+  publicidade são coletados e compartilhados com essas redes.
+- A compra do Premium é processada pelo Google Play. Não recebemos
+  nem armazenamos dados do seu cartão ou meio de pagamento.
+- Não vendemos dados pessoais. Compartilhamos dados apenas com os
+  prestadores descritos nesta política, para as finalidades aqui
+  indicadas.
+
+3. Dados que ficam no seu aparelho
+
+Ficam armazenados localmente, no banco de dados e nas preferências
+do aplicativo: partidas (lances, resultado, tempos do relógio),
+nomes de jogadores que você digita, histórico, estatísticas locais,
+configurações (tema, orientação, privacidade), a preferência de
+coleta de diagnóstico e o estado da compra Premium.
+
+Não enviamos nomes de jogadores, lances, posições, notações ou
+qualquer conteúdo de partida para servidores nossos — não operamos
+servidor do jogo. Esses dados locais também não são incluídos nos
+eventos de estatísticas nem nos relatórios de falha descritos
+abaixo, que usam apenas valores fixos internos do aplicativo.
+
+Se o backup automático do Android estiver ligado no seu aparelho, o
+sistema pode incluir dados do aplicativo no backup da sua conta
+Google e restaurá-los em outro aparelho, conforme as regras e os
+controles do Android/Google. Isso é controlado por você nas
+configurações do aparelho.
+
+Apagar os dados do aplicativo ou desinstalar o TODOS! remove os
+dados locais do aparelho. Cópias em backup do Android seguem as
+regras do próprio backup.
+
+4. Diagnóstico e estatísticas de uso (Google Firebase)
+
+Usamos dois serviços do Google Firebase:
+
+a) Firebase Crashlytics — quando o aplicativo fecha por erro
+(crash), trava (ANR) ou registra uma falha tratada internamente,
+são enviados relatórios técnicos: tipo do erro e pilha de chamadas
+(stack trace), modelo do aparelho, versão do Android e do
+aplicativo, estado técnico do aparelho no momento da falha,
+registros internos curtos de navegação (por exemplo, qual tela
+estava aberta) e chaves internas com valores fixos do aplicativo
+(tela, tema visual, jogo e variante atuais). Projetamos o
+aplicativo para que esses relatórios não contenham nomes de
+jogadores nem conteúdo de partidas.
+
+b) Firebase Analytics (Google Analytics for Firebase) — eventos de
+uso gerados pelo aplicativo (abertura, partida iniciada e partida
+terminada, sempre só com valores fixos internos: jogo, variante,
+modo, resultado e motivo) e eventos automáticos do próprio SDK
+(primeira abertura, início de sessão, engajamento, atualização do
+aplicativo). O Analytics também pode coletar o ID de publicidade
+do Android (AAID), usado para medição e atribuição.
+
+Esses serviços usam identificadores pseudônimos da instalação
+(identificador de instância do Analytics, ID de instalação do
+Firebase, UUID de instalação do Crashlytics e identificador de
+sessão) e informações técnicas do aparelho (modelo, sistema,
+idioma, versão do aplicativo). O Google pode processar o endereço
+IP da conexão para fins técnicos, de segurança e de localização
+aproximada (cidade/região), conforme a política dele.
+
+Finalidades: corrigir falhas, manter a estabilidade, entender de
+forma agregada quais jogos e variantes são usados e melhorar o
+aplicativo. Bases legais (LGPD): legítimo interesse para
+diagnóstico, segurança e melhoria do serviço, com a possibilidade
+de oposição pelo desligamento descrito na seção 7.
+
+5. Publicidade (Appodeal e redes parceiras)
+
+Na versão gratuita, exibimos anúncios em banner por meio do
+Appodeal, uma plataforma de mediação que pode exibir anúncios de
+diversas redes parceiras. Somente o formato banner é usado; não
+exibimos anúncios intersticiais nem vídeos premiados.
+
+Para exibir, medir e proteger os anúncios contra fraude, o
+Appodeal e as redes parceiras podem coletar e compartilhar entre
+si, conforme as políticas de cada uma:
+
+- ID de publicidade do Android (AAID) e outros identificadores de
+  dispositivo ou de instalação usados para publicidade;
+- endereço IP, operadora e tipo de conexão;
+- modelo do aparelho, versão do sistema, idioma, fuso horário,
+  tamanho de tela e outras características técnicas (incluindo
+  user-agent e informações de desempenho/memória);
+- interações com os anúncios (impressões, cliques, visualização) e
+  interações com o aplicativo relacionadas à medição de anúncios;
+- dados de diagnóstico e desempenho do SDK de anúncios.
+
+Não coletamos localização precisa para publicidade e o aplicativo
+não pede permissão de localização. Não informamos às redes de
+anúncio seu nome, e-mail, nomes de jogadores ou conteúdo das
+partidas, e não usamos um identificador de usuário próprio para
+publicidade.
+
+Os anúncios podem ser personalizados com base no AAID e nos dados
+acima, conforme as configurações do seu aparelho e, onde exigido
+por lei, o seu consentimento coletado pelo formulário de
+consentimento exibido no aplicativo. Finalidades: exibição e
+medição de publicidade, limitação de frequência, prevenção a
+fraude e financiamento da versão gratuita. Bases legais (LGPD):
+consentimento, quando exigido para publicidade personalizada, e
+legítimo interesse para medição, segurança e prevenção a fraude,
+respeitados os seus direitos de oposição e as configurações do
+aparelho.
+
+Como limitar a publicidade personalizada:
+
+- Android: Configurações > Privacidade > Anúncios — você pode
+  excluir o ID de publicidade ou redefini-lo; ao excluir, os
+  aplicativos deixam de receber o AAID para personalização.
+- No formulário de consentimento, quando exibido, você pode recusar
+  ou rever suas escolhas de publicidade personalizada.
+- Comprando o Premium, os banners deixam de ser exibidos (seção 6).
+
+Políticas dos prestadores de publicidade:
+- Appodeal: https://appodeal.com/privacy-policy/
+- Google (publicidade e Firebase):
+  https://policies.google.com/privacy e
+  https://firebase.google.com/support/privacy
+As redes parceiras que efetivamente exibem anúncios podem variar
+por país e disponibilidade; cada uma trata os dados conforme a
+própria política.
+
+6. Premium e pagamentos (Google Play Billing)
+
+O Premium é uma compra única opcional dentro do aplicativo, pelo
+preço exibido na loja (referência: R$ 10; o preço final é o da
+Google Play no seu país), que remove os anúncios em banner.
+
+O pagamento é processado integralmente pelo Google Play
+(Google Play Billing). Não recebemos, não vemos e não armazenamos
+número de cartão, dados bancários ou credenciais da sua conta
+Google. Recebemos apenas a confirmação técnica da compra (produto
+comprado e estado da transação) para liberar o Premium no aparelho
+e permitir restaurar a compra. O histórico de compras fica na sua
+conta Google, sob as regras do Google.
+
+Importante: o Premium remove os anúncios, mas não desliga, por si
+só, a coleta de diagnóstico e estatísticas do Firebase — essa tem
+controle próprio em Configurações > Privacidade (seção 7).
+
+Finalidade: executar a compra e liberar o recurso adquirido. Base
+legal (LGPD): execução de contrato.
+
+7. Suas escolhas e controles
+
+- Diagnóstico e estatísticas: ligados por padrão, podem ser
+  desligados a qualquer momento em Configurações > Privacidade >
+  "Diagnóstico e estatísticas de uso". Desligado, o aplicativo não
+  registra os eventos de uso nem envia relatórios de falha, e
+  relatórios de falha ainda não enviados guardados no aparelho são
+  apagados ao desligar. O desligamento completo do Crashlytics
+  vale a partir da próxima abertura do aplicativo, conforme o
+  funcionamento do SDK. O jogo funciona igual com a coleta desligada.
+- Esse interruptor não desliga os anúncios nem a coleta das redes
+  de publicidade. Para isso, use as configurações de anúncios do
+  Android, o formulário de consentimento quando exibido, ou o
+  Premium.
+- Desligar coletas não apaga dados já enviados antes; para pedir
+  exclusão, veja a seção 10.
+- Limpar os dados do aplicativo ou reinstalar restaura as
+  configurações padrão (coleta de diagnóstico ligada, novos
+  identificadores de instalação). A compra Premium pode ser
+  restaurada pela sua conta Google Play.
+
+8. Compartilhamento de dados
+
+Compartilhamos dados somente com:
+
+- Google (Firebase Analytics, Firebase Crashlytics e Google Play
+  Billing), como prestador dos serviços descritos;
+- Appodeal e redes de anúncio parceiras, para publicidade na versão
+  gratuita;
+- autoridades públicas, quando exigido por lei ou ordem válida.
+
+Não vendemos dados pessoais e não compartilhamos dados com
+terceiros para marketing próprio deles fora da publicidade descrita
+nesta política.
+
+9. Transferências internacionais
+
+Os prestadores acima operam infraestrutura global; dados de
+diagnóstico, estatísticas e publicidade podem ser processados em
+servidores fora do Brasil, inclusive nos Estados Unidos e na União
+Europeia, conforme as políticas e salvaguardas de cada prestador.
+Ao usar o aplicativo, você está ciente dessa transferência
+internacional, realizada nos termos da LGPD para a execução dos
+serviços descritos.
+
+10. Retenção, exclusão e seus direitos
+
+Retenção: relatórios do Crashlytics são mantidos pelo Firebase por
+até 90 dias, quando começa o processo de remoção, conforme a
+documentação do serviço. Dados do Analytics são mantidos conforme
+a configuração de retenção do projeto e os prazos do Google. Dados
+de publicidade são mantidos pelo Appodeal e pelas redes parceiras
+conforme as políticas deles. Identificadores de instalação
+permanecem enquanto o aplicativo estiver instalado com os dados
+dele, ou até serem apagados/redefinidos. Dados locais ficam no
+aparelho até você apagá-los ou desinstalar.
+
+Direitos do titular (LGPD, art. 18): você pode solicitar
+confirmação da existência de tratamento, acesso, correção de dados
+incompletos ou desatualizados, anonimização, bloqueio ou exclusão
+de dados desnecessários ou tratados em desconformidade,
+portabilidade quando aplicável, informação sobre compartilhamento,
+oposição a tratamentos baseados em legítimo interesse e revogação
+do consentimento quando ele for a base legal. Para exercer, escreva
+para msr0@yahoo.com.
+
+Como não temos conta nem cadastro com o seu nome, podemos precisar
+de informações técnicas (por exemplo, modelo do aparelho e data
+aproximada de instalação/uso) para tentar localizar registros, e
+nem sempre é possível identificar registros individuais em dados
+agregados, pseudonimizados ou já anonimizados. Você também pode
+parar coletas futuras pelos controles da seção 7, apagar os dados
+locais limpando os dados do aplicativo ou desinstalando, e
+excluir/redefinir o ID de publicidade nas configurações do Android.
+Se entender que seus direitos não foram atendidos, você pode
+peticionar à Autoridade Nacional de Proteção de Dados (ANPD).
+
+11. Segurança
+
+Os dados de diagnóstico, estatísticas, publicidade e compra
+trafegam por conexões criptografadas (HTTPS/TLS) dos respectivos
+SDKs, observadas as configurações de rede exigidas pelos SDKs de
+anúncio. Os dados das partidas ficam no aparelho, protegidos pelos
+mecanismos do Android (área privada do aplicativo). Nenhum sistema
+é totalmente imune a incidentes; se ocorrer incidente de segurança
+relevante envolvendo dados sob nosso controle, adotaremos as
+medidas cabíveis e as comunicações exigidas pela LGPD.
+
+12. Crianças e adolescentes
+
+O TODOS! é um jogo de tabuleiro sem conta, sem comunicação entre
+usuários e sem coleta intencional de dados pessoais de crianças
+além dos dados técnicos de diagnóstico, estatísticas e publicidade
+descritos nesta política. O tratamento de dados de crianças e
+adolescentes, quando ocorrer, deve observar o melhor interesse e,
+nos casos exigidos pela LGPD, o consentimento específico de pelo
+menos um dos pais ou responsável legal. Pais e responsáveis podem
+desligar a coleta de diagnóstico em Configurações > Privacidade,
+limitar a publicidade personalizada nas configurações do Android,
+adquirir o Premium para remover anúncios, ou nos escrever pelo
+e-mail de contato para pedir informações ou exclusão. Se você é
+responsável por uma criança e acredita que dados dela foram
+tratados de forma inadequada, fale conosco.
+
+13. Alterações desta política
+
+Podemos atualizar esta política para refletir mudanças no
+aplicativo, nos prestadores ou na legislação. A versão vigente é a
+publicada nesta página, com a data de atualização no topo.
+Alterações relevantes serão comunicadas de forma razoável, por
+exemplo na ficha do aplicativo ou dentro dele, antes de produzirem
+efeitos quando a lei assim exigir. O uso continuado após a
+vigência da nova versão indica ciência dela, sem prejuízo dos seus
+direitos de oposição, revogação de consentimento e exclusão.
+
+14. Contato
+
+Controlador: YanaKa-ON! — Technology & Software Lab.
+Encarregado de proteção de dados e canal de privacidade:
+msr0@yahoo.com.
+
+Para dúvidas sobre esta política, exercício de direitos ou
+reclamações, escreva para esse e-mail. Responderemos em prazo
+razoável, conforme a LGPD.
+
+YanaKa-ON! — Technology & Software Lab
+"Beyond Code. Beyond Limits."
